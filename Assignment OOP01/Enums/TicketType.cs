@@ -5,10 +5,10 @@ using System.Text;
 
 namespace Assignment_OOP01.Enums
 {
-    internal enum TicketType
-    {
-        Standard ,
-        VIP ,
-        IMAX
-    }
+    //internal enum TicketType
+    //{
+    //    Standard ,
+    //    VIP ,
+    //    IMAX
+    //}
 }

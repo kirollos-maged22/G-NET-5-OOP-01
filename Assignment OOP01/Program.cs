@@ -16,7 +16,7 @@ namespace Assignment_OOP01
     {
         static void Main(string[] args)
         {
-            #region Part 01
+            #region Part 01 Theoretical part
             #region Question 01 Class VS Struct
             //                    class                                struct
             //                    ------                               -------
@@ -80,31 +80,28 @@ namespace Assignment_OOP01
             #endregion
             #endregion
 
-            #region Part 02 
+            #region Part 02 project part
 
-            Console.Write("Movie Name: ");
-            string? name = Console.ReadLine();
-            Console.Write("Ticket Type (0 = Standard , 1 = VIP , 2 = IMAX ) : ");
-            bool Type = int.TryParse(Console.ReadLine() , out int typeParsed);
-            Console.Write("Seat Class (A , B , C) : ");
-            string Seatclass = Console.ReadLine();
-            Console.Write("Enter Seat Number : ");
-            bool seatnumber = int.TryParse(Console.ReadLine(), out int number);
-            Console.Write("Price : ");
-            bool price = double.TryParse(Console.ReadLine() , out double num);
+            //Console.Write("Movie Name: ");
+            //string? name = Console.ReadLine();
+            //Console.Write("Ticket Type (0 = Standard , 1 = VIP , 2 = IMAX ) : ");
+            //bool Type = int.TryParse(Console.ReadLine() , out int typeParsed);
+            //Console.Write("Seat Class (A , B , C) : ");
+            //string Seatclass = Console.ReadLine();
+            //Console.Write("Enter Seat Number : ");
+            //bool seatnumber = int.TryParse(Console.ReadLine(), out int number);
+            //Console.Write("Price : ");
+            //bool price = double.TryParse(Console.ReadLine() , out double num);
 
-            Ticket tic01 = new Ticket(name, typeParsed, Seatclass, num);
-            Ticket tic02 = new Ticket(name);
-            tic01.TicketInfo();
-            Console.WriteLine("Have Discount? (tell us your Amount(0.00)) : ");
-            double discountAmount = double.Parse(Console.ReadLine());
-            tic01.ApplyDiscount(discountAmount);
-            tic01.DiscountedTicketInfo();
-
-
-
-
+            //Ticket tic01 = new Ticket(name, typeParsed, Seatclass, num);
+            //Ticket tic02 = new Ticket(name);
+            //tic01.TicketInfo();
+            //Console.WriteLine("Have Discount? (tell us your Amount(0.00)) : ");
+            //double discountAmount = double.Parse(Console.ReadLine());
+            //tic01.ApplyDiscount(discountAmount);
+            //tic01.DiscountedTicketInfo();
             #endregion
+
         }
     }  
 }

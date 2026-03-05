@@ -6,13 +6,13 @@ namespace Assignment_OOP01.Structs
 {
     public struct SeatLocation
     {
-        public string SeatRow;
-        public int SeatNumber;
+        //public string SeatRow;
+        //public int SeatNumber;
 
-        public SeatLocation(string seatRow , int seatNumber)
-        {
-            SeatRow = seatRow;
-            SeatNumber = seatNumber;
-        }
+        //public SeatLocation(string seatRow , int seatNumber)
+        //{
+        //    SeatRow = seatRow;
+        //    SeatNumber = seatNumber;
+        //}
     }
 }
